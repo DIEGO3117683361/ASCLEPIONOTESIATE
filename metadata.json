@@ -1,0 +1,7 @@
+{
+  "name": "ASCLEPIO Notes",
+  "description": "An intelligent note-taking app that transcribes your voice memos, organizes them with AI, and highlights key points and tasks. Record directly or upload audio files to turn spoken words into structured, easy-to-review notes.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
